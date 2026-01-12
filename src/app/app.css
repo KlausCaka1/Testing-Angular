@@ -1,0 +1,38 @@
+.container {
+  margin: 1rem;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fdf6f0; /* soft coffee-like background */
+  border-radius: 12px;       /* rounded corners */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* subtle shadow */
+  width: 200px;              /* uniform card size */
+  transition: transform 0.2s, box-shadow 0.2s; /* hover animation */
+}
+
+.container:hover {
+  transform: translateY(-5px);  /* slight lift on hover */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.container img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover; /* ensures image fills area nicely */
+  border-radius: 8px;
+  margin-bottom: 0.8rem;
+}
+
+.container span:first-child {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+  text-align: center;
+}
+
+.container span:last-child {
+  font-size: 0.95rem;
+  color: #555;
+  text-align: center;
+}
