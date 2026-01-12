@@ -10,6 +10,8 @@ export class ApiFetch {
   constructor(private http: HttpClient) {
   }
 
+  //You can change with you own url here
+
   urlPath: string = 'data.json';
 
 
